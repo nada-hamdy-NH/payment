@@ -1,0 +1,15 @@
+ import 'package:flutter/material.dart';
+import 'package:flutter_svg/svg.dart';
+import 'package:payment/core/utils/styles.dart';
+
+AppBar buildAppBar( {final String? title}) {
+    return AppBar(
+      leading: Center(child: SvgPicture.asset('assets/svgs/arrow_back.svg')),
+      centerTitle: true,
+      backgroundColor: Colors.transparent,
+      elevation: 0,
+      title:  Text(title??"",textAlign:TextAlign.center,
+      style:Styles.style25
+      ),
+    );
+  }
